@@ -1,0 +1,249 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+body{
+    background-color: black;
+    padding: 20px;
+}
+nav{
+    background-color: white;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+}
+/*media Queries Mobile-First-Approach*/
+@media (min-width:300px){
+    nav{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 2vh 0;
+    }
+    nav img{
+        height: 4vh;
+        width: auto;
+        border-radius: 50%;
+        }
+    nav h1{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bolder;
+        margin-top: 5px;
+        margin-left: 5px;
+        color: black;
+    }
+    .hero{
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    
+    }
+    .one h4,p {
+        text-align: center;
+        padding: 5px;
+        
+    }
+    .one h4{
+        padding-top: 30px;
+    }
+    .one img{
+        width: 300px;
+    }
+    .two{
+        background-color: white;
+        padding: 10px;
+        border-radius: 10px;
+        width: 100%;
+        margin: 5px auto;
+        
+    }
+    .two label{
+        color: black;
+    }
+    .two input[type="text"]{
+    border: none;
+    outline: none;
+    border-bottom: 2px solid gray;
+    margin: 10px;
+    padding: 10px;
+    width: 90%;
+    color: black;
+    }
+    .two input[type="radio"],input[type="checkb0x"]{
+    margin-right: 5px;
+    margin-top: 2px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    }
+    .checkbox{
+    margin-left: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    }
+    .button{
+    background-color: black;
+    font-weight: bolder;
+    padding: 10px;
+    border: none;
+    outline: none;
+    width: 90%;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left:20px ;
+    }
+    .equipments_list h3{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    }
+    .cards img{
+    height:  100px;
+    margin-left: 10px;
+    
+    }
+    .cards{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    }
+    .card{
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px;
+    margin: 5px;
+    }
+    .segmentA{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 20px;
+    }
+    .segmentA img{
+    width: 60%;
+    }
+    .segmentA h3{
+    color: black;
+    }
+    .segmentB{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 20px;
+    }
+    .segmentB img{
+    width: 60%;
+    }
+    .segmentB h3{
+    color: black;
+    }
+    
+}
+@media (min-width:700px) {
+    .one h4,p{
+        font-size: 30px;
+    }
+
+    .one img{
+        width: 500px;
+        height: 400px;
+    }
+    .two{
+        font-size: 20px;
+    
+    }
+
+    .equipments_list h3{
+        font-size: 30px;
+
+    }
+    .cards img{
+        height: 200px;
+        margin-left: 50px;
+    }
+    .cards{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+    .card{
+        background-color: white;
+        border-radius: 40px;
+        padding: 20px;
+        margin: 20px;
+    }
+    
+    .segments{
+        display: flex;
+        flex-direction: row;
+    
+    }
+    .segmentA{
+        width: 350px;
+
+    }
+    .segmentB{
+        width: 350px;
+    }
+}
+@media (min-width:900px) {
+    nav{
+        justify-content: left;
+        
+    }
+    nav img{
+        margin-left: 10px;
+    }
+    .one h4,p{
+        display: none;
+    }
+    .hero{
+        display: flex;
+        flex-direction: row-reverse;
+        width: 90%;
+        margin: 0 auto;
+    }
+    .two{
+        font-size: 15px;
+    }
+    .equipments_list h3{
+        font-size: 18px;
+    }
+    .cards{
+        display: grid;
+        grid-template-columns:repeat(4,1fr);
+    }
+    .card img{
+        height: 80px;
+        margin-left: 40px;
+    }
+    .segments{
+        margin-left: 80px;
+    }
+    .segments h3{
+        font-size: 18px;
+    }
+    .segmentA{
+        width: 40%;
+    }
+    .segmentB{
+        width: 40%;
+    }
+
+
+}
+@media (min-width:1024) {
+    
+}
